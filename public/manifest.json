@@ -1,0 +1,9 @@
+{
+  "name": "FitZone Gym & Digital Platform",
+  "short_name": "FitZone",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0A0C",
+  "theme_color": "#D4AF37",
+  "description": "Smart Gym Mobile App with Member Dashboard, Admin Panel, AI Fitness Assistant & WhatsApp Integration"
+}

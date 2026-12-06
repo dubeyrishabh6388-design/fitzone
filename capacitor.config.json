@@ -1,0 +1,8 @@
+{
+  "appId": "com.fitzone.gymapp",
+  "appName": "FitZone",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
